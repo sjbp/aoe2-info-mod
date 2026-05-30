@@ -1,0 +1,6 @@
+{
+  "Author": "Sebastián JBP",
+  "Title": "Spies & Market Intel - Eco Reader Tooltips",
+  "Description": "<p>Makes hidden economy intel obvious without leaving your HUD - by rewriting the tooltips you already hover.</p><p>SPIES (Castle + Imperial Age): the extended tooltip now spells out the classic trick - enemy civilian units = Spies cost / 200 - with a quick-read table and the caveats (counts trade and fishing units, caps at 150, Chinese discount).</p><p>MARKET: the building tooltip explains the exchange rate is global, so a price move you did not cause reveals an enemy buying or selling.</p><p>Text only, client-side and ranked-safe: it changes no game values and your opponent does not need the mod. English strings for now.</p>",
+  "CacheStatus": 0
+}

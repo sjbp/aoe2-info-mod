@@ -1,0 +1,9 @@
+Replace this file with `Thumbnail.jpg` before publishing.
+
+Requirements (from the modding research):
+  - Must be named exactly `Thumbnail.jpg` and live in this folder (the mod root).
+  - Use .jpg, NOT .png - a .png thumbnail is a known cause of upload failures.
+  - Square (1:1) looks best in the in-game Mod Centre and on the website grid.
+
+The mod loads and tests fine locally WITHOUT a thumbnail; it is only needed for a
+clean listing when you publish. See docs/PUBLISHING.md.
